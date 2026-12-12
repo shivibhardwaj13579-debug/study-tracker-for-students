@@ -1,0 +1,6 @@
+{
+  "name": "Shivi Tracker",
+  "description": "Personal study and exam preparation tracker with custom subjects, school and competition level categories, flexible chapter columns, and AI-guided themes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
